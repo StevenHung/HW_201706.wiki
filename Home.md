@@ -15,7 +15,20 @@
   Password：資料庫的密碼<br/>
 
 ## 資料準備
-<pre>--員工資料
+<pre>--公司資料
+CREATE TABLE company (
+  company_Id INT,
+  company varchar(200),
+  uniform_No varchar(100),
+  address varchar(200),
+  telephone varchar(50),
+  fax varchar(50)
+);
+
+INSERT INTO company (company_Id, uniform_No, company, address, telephone, fax) VALUES (1, '80xxxx37', 'SL科技', '北市中正區XX路51號7樓之11', '(02)2311xx12', '(02)2311xx27');
+INSERT INTO company (company_Id, uniform_No, company, address, telephone, fax) VALUES (2, '80xxxx38', 'ST科技', '北市中正區XX路51號7樓之12', '(02)2311xx32', '(02)2311xx32');
+
+--員工資料
 CREATE TABLE employee (
   employee_Id INT,
   company_Id INT,

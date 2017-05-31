@@ -1,4 +1,4 @@
-## 設定iReport資料庫連線：
+## 設定iReport資料庫連線
   * 匯入JDBC Driver
   * 設定iReport與資料庫的連線
 
@@ -63,6 +63,9 @@ INSERT INTO employee (employee_Id, company_Id, chinese_Name, english_Name, exten
 INSERT INTO employee (employee_Id, company_Id, chinese_Name, english_Name, extension, phone, is_Leave, email) VALUES (105, 1, '蔡O騰', 'Allen',  ' ',   '0952xxxx35', 'Y', 'allen.tsai@ooxx.com.tw');
 </pre>
 
+## 編輯與執行iReport檔案
+
+
 ## iReport區塊特性說明
 * Title：只會在整個檔案的第一頁最上方出現。
 * Page Header：除了第一頁會在Title底下以外，其他頁面Page Header都會在最上面。
@@ -74,7 +77,7 @@ INSERT INTO employee (employee_Id, company_Id, chinese_Name, english_Name, exten
 * Summary：顯示在最後一頁之後。
 * Background：顯式於每一頁背景底層。
 
-## JasperReport 簡介：
+## JasperReport 簡介
 JasperReport是一個用Java開發的開源的程式庫，使用者能夠透過它，利用Java語言來開發具有報表功能的程式。
 
 ### 基本物件
